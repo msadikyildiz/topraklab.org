@@ -1,18 +1,18 @@
 {
   "systemsBiology": [
     {
-      "authors": "Ilona K Gaszek, Muhammed Sadık Yıldız, Zhaoxu Meng, Jose Alberto de la Paz, Sophia Maria Alvarez, Faruck Morcos, Milo M Lin, Erdal Toprak",
-      "title": "Higher-order epistasis drives evolutionary unpredictability toward novel antibiotic resistance",
-      "journal": "Biorxiv",
-      "year": 2025,
-      "url": "https://www.biorxiv.org/content/10.1101/2025.07.08.663783v1.abstract"
+      "authors": "Adam Lyon, Muhammed Sadık Yıldız, Samuel Cooke, Ayesha Ahmed, Fatma Coskun, Scott H. Saunders, Adam Rosenthal, Erdal Toprak",
+      "title": "Recurrent Extinction of Resistance Mutations Leads to Convergent Multidrug Resistance in Sequential Antibiotic Treatment",
+      "journal": "Nature Communications (in press)",
+      "year": 2026,
+      "url": "https://doi.org/10.1101/2025.04.08.647880"
     },
     {
-      "authors": "Adam Lyon, Muhammed Sadık Yıldız, Erdal Toprak",
-      "title": "Context-dependent evolutionary dynamics toward bacterial survival during sequential antibiotic treatment",
-      "journal": "Biorxiv",
-      "year": 2025,
-      "url": "https://www.biorxiv.org/content/10.1101/2025.04.08.647880v2.abstract"
+      "authors": "Ilona K Gaszek, Muhammed Sadık Yıldız, Zhaoxu Meng, Jose Alberto de la Paz, Sophia Maria Alvarez, Deniz Sezer, Faruck Morcos, Milo M Lin, Erdal Toprak",
+      "title": "Higher-order epistasis drives evolutionary unpredictability toward new antibiotic resistance",
+      "journal": "Nature Communications 17, 11084",
+      "year": 2026,
+      "url": "https://doi.org/10.1038/s41467-026-77182-z"
     },
     {
       "authors": "FS Coskun, J Quick, E Toprak",
