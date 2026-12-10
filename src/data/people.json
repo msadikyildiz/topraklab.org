@@ -14,15 +14,6 @@
       "bio": "Deniz Sezer received his Ph.D. in Physics in 2008 from Cornell. In his doctoral work he calculated electron spin resonance spectra of a protein from atomistic trajectories generated through molecular dynamics simulations. As a postdoctoral researcher, he used molecular dynamics simulations to rationalize dynamic nuclear polarization experiments. In 2010, he became a faculty member at Sabanci University in Istanbul, where he investigated the kinetics of drug-membrane permeation. In the Toprak Lab, he focuses on the statistical inference of fitness landscapes, specifically establishing the quantitative framework for the massive-scale mutant competition experiments."
     },
     {
-      "name": "Muhammed Sad\u0131k Y\u0131ld\u0131z, Ph.D.",
-      "shortName": "Sad\u0131k",
-      "role": "Adjunct Instructor",
-      "image": "sadik-yildiz.jpg",
-      "slug": "sadik-yildiz",
-      "bio": "I first joined the Toprak Lab as an undergraduate at Sabancı University, where I helped design and build several iterations of the original morbidostat. During my Ph.D. in Systems Biology at Harvard with Johan Paulsson, I built and ran the longest continuous culture evolution experiment to date and studied the limits of the fastest possible exponential growth. During and after graduate school, I helped Kernal Biologics develop computational tools for mRNA therapeutic payload optimization. I returned to the Toprak Lab in 2022. My current research is focused on the design of an end-to-end genomics pipeline from blood draw to diagnosis that powers our liquid biopsy program. This work led us to found <a href=\"https://earlymarker.bio\">Early Marker</a>. When I'm not checking out cryptic gene annotations or staring at code, I enjoy history and fiction, in print or on screen, or in the form of real-time strategy games.",
-      "researchAreas": ["antibiotic-resistance", "liquid-biopsy"]
-    },
-    {
       "name": "Fatma Sevde Coskun, Ph.D.",
       "role": "Postdoctoral Fellow",
       "image": "fatma-coskun.jpg",
@@ -37,6 +28,15 @@
       "slug": "ayesha-ahmed",
       "bio": "I am a Research Associate in the Toprak Lab. I received my bachelor’s degree in molecular and cell biology at the University of Texas at Dallas. I am currently working on processing patient blood samples for RNA extraction to assist in early detection of various types of cancer. I previously worked for Dr. Ellen Vitetta in the Department of Immunology, where we developed and tested a RiVax vaccine to protect against the lethal effects of ricin exposure. I also worked on antibody serum profiling to correlate vaccine protection to ricin toxin challenge in mice and Rhesus macaques. In my free time, I enjoy watching culinary competitions and visiting art museums.",
       "researchAreas": ["liquid-biopsy"]
+    },
+    {
+      "name": "Muhammed Sad\u0131k Y\u0131ld\u0131z, Ph.D.",
+      "shortName": "Sad\u0131k",
+      "role": "Adjunct Instructor",
+      "image": "sadik-yildiz.jpg",
+      "slug": "sadik-yildiz",
+      "bio": "I first joined the Toprak Lab as an undergraduate at Sabancı University, where I helped design and build several iterations of the original morbidostat. During my Ph.D. in Systems Biology at Harvard with Johan Paulsson, I built and ran the longest continuous culture evolution experiment to date and studied the limits of the fastest possible exponential growth. During and after graduate school, I helped Kernal Biologics develop computational tools for mRNA therapeutic payload optimization. I returned to the Toprak Lab in 2022. My current research is focused on the design of an end-to-end genomics pipeline from blood draw to diagnosis that powers our liquid biopsy program. This work led us to found <a href=\"https://earlymarker.bio\">Early Marker</a>. When I'm not checking out cryptic gene annotations or staring at code, I enjoy history and fiction, in print or on screen, or in the form of real-time strategy games.",
+      "researchAreas": ["antibiotic-resistance", "liquid-biopsy"]
     }
   ],
   "utswAlumni": [
